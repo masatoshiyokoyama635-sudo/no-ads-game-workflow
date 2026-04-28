@@ -1,0 +1,54 @@
+# Ignore generated, private, and third-party files
+
+# APK packages and signing sidecars
+*.apk
+*.apks
+*.xapk
+*.idsig
+
+# User-provided APKs and build outputs
+original_apk/*
+modded_apk/*
+work/*
+decompiled/*
+
+# Third-party binaries and large tools
+tools/*.jar
+tools/*.exe
+tools/*.dll
+tools/*.so
+tools/il2cppdumper/
+
+# Signing keys
+*.keystore
+*.jks
+debug.keystore
+
+# Runtime data and logs
+*.log
+*.jsonl
+player_cache.jsonl
+resource_cache.jsonl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / frontend cache if used later
+node_modules/
+dist/
+build/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keep directory placeholders
+!original_apk/.gitkeep
+!modded_apk/.gitkeep
+!work/.gitkeep
+!tools/.gitkeep

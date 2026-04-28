@@ -1,0 +1,17 @@
+{
+  "appVersion": "example-1.0.0",
+  "abi": "arm64-v8a",
+  "notes": "Copy this file to offsets.local.json and replace values after authorized analysis.",
+  "patches": [
+    {
+      "name": "ExampleMethodA",
+      "description": "Example IL2CPP method patch target. Replace with your own authorized target.",
+      "offset": "0x00000000",
+      "patch": "replace-with-your-own-patch-bytes"
+    }
+  ],
+  "gadget": {
+    "enabled": false,
+    "script": "scripts/gadget_debug_template.js"
+  }
+}
